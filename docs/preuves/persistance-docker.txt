@@ -1,0 +1,13 @@
+Persistance des données et état du conteneur (EQ-05, EQ-08)
+Sortie du terminal, 15/12/2026, PC de Malek.
+Contexte : image reconstruite avec "docker compose up --build -d", nouveau conteneur.
+
+> docker compose ps
+NAME                          IMAGE                       COMMAND                  SERVICE   CREATED              STATUS                        PORTS
+bibliotheque-iso25010-app-1   bibliotheque-iso25010-app   "sh -c 'python manag…"   app       About a minute ago   Up About a minute (healthy)   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
+
+> docker compose exec app python manage.py donnees_demo
+Les données de démonstration existent déjà : rien à faire.
+
+Lecture : le conteneur a été créé une minute plus tôt, mais la base contenait déjà
+les données. Elles viennent du volume Docker "donnees", conservé entre les conteneurs.
