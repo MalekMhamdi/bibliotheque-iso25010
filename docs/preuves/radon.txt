@@ -1,0 +1,129 @@
+﻿comptes\admin.py
+    C 12:0 UtilisateurAdmin - A (1)
+comptes\apps.py
+    C 4:0 ComptesConfig - A (1)
+comptes\models.py
+    C 9:0 UtilisateurManager - A (2)
+    C 23:0 Utilisateur - A (2)
+    M 16:4 UtilisateurManager.create_superuser - A (1)
+    M 44:4 Utilisateur.__str__ - A (1)
+comptes\permissions.py
+    F 30:0 verifier_role - A (3)
+    C 117:0 RoleRequisMixin - A (3)
+    M 123:4 RoleRequisMixin.dispatch - A (2)
+    F 73:0 role_requis - A (1)
+comptes\views.py
+    F 10:0 liste_utilisateurs - A (1)
+comptes\migrations\0001_initial.py
+    C 9:0 Migration - A (1)
+comptes\migrations\0002_alter_utilisateur_managers.py
+    C 7:0 Migration - A (1)
+comptes\migrations\0003_utilisateur_penalite_impayee.py
+    C 7:0 Migration - A (1)
+catalogue\admin.py
+    C 11:0 AuteurAdmin - A (1)
+    C 17:0 LivreAdmin - A (1)
+catalogue\apps.py
+    C 4:0 CatalogueConfig - A (1)
+catalogue\models.py
+    C 13:0 Auteur - A (2)
+    C 27:0 Livre - A (2)
+    M 23:4 Auteur.__str__ - A (1)
+    M 55:4 Livre.__str__ - A (1)
+catalogue\recherche.py
+    F 8:0 rechercher_livres - A (3)
+catalogue\validators.py
+    F 19:0 valider_isbn - A (2)
+catalogue\views.py
+    C 160:0 LivreSuppression - A (3)
+    C 49:0 AuteurCreation - A (2)
+    C 63:0 AuteurModification - A (2)
+    C 77:0 AuteurSuppression - A (2)
+    C 109:0 LivreListe - A (2)
+    C 130:0 LivreCreation - A (2)
+    C 144:0 LivreModification - A (2)
+    M 166:4 LivreSuppression.post - A (2)
+    C 41:0 AuteurListe - A (1)
+    M 56:4 AuteurCreation.form_valid - A (1)
+    M 70:4 AuteurModification.form_valid - A (1)
+    M 83:4 AuteurSuppression.form_valid - A (1)
+    M 120:4 LivreListe.get_queryset - A (1)
+    M 123:4 LivreListe.get_context_data - A (1)
+    M 137:4 LivreCreation.form_valid - A (1)
+    M 151:4 LivreModification.form_valid - A (1)
+    M 174:4 LivreSuppression.form_valid - A (1)
+catalogue\management\commands\generer_catalogue.py
+    M 104:4 Command.handle - A (5)
+    C 95:0 Command - A (3)
+    M 129:4 Command._preparer_auteurs - A (3)
+    M 143:4 Command._isbns_libres - A (3)
+    M 98:4 Command.add_arguments - A (1)
+    M 154:4 Command._nouveau_livre - A (1)
+catalogue\migrations\0001_initial.py
+    C 8:0 Migration - A (1)
+prets\apps.py
+    C 4:0 PretsConfig - A (1)
+prets\models.py
+    C 7:0 Pret - A (2)
+    M 28:4 Pret.__str__ - A (1)
+prets\regles.py
+    F 26:0 peut_reserver - A (3)
+    F 11:0 date_retour_prevue - A (1)
+    F 16:0 jours_de_retard - A (1)
+    F 21:0 calculer_penalite - A (1)
+    F 34:0 quota_atteint - A (1)
+    F 39:0 nb_disponibles - A (1)
+prets\services.py
+    F 24:0 reserver - A (4)
+    F 48:0 remettre - A (2)
+    F 61:0 marquer_retards - A (2)
+    F 72:0 rendre - A (2)
+    F 92:0 annuler - A (2)
+    C 19:0 RegleMetierError - A (1)
+prets\statistiques.py
+    F 13:0 calculer_statistiques - A (4)
+prets\views.py
+    F 94:0 pret_annuler - A (4)
+    F 19:0 _executer - A (3)
+    F 31:0 pret_reserver - A (2)
+    F 51:0 pret_liste - A (2)
+    F 43:0 mes_prets - A (1)
+    F 70:0 pret_remettre - A (1)
+    F 82:0 pret_rendre - A (1)
+    F 108:0 tableau_de_bord - A (1)
+prets\management\commands\donnees_demo.py
+    M 38:4 Command.handle - A (5)
+    C 31:0 Command - A (4)
+    M 34:4 Command.add_arguments - A (1)
+prets\management\commands\marquer_retards.py
+    C 14:0 Command - A (2)
+    M 17:4 Command.handle - A (1)
+prets\migrations\0001_initial.py
+    C 9:0 Migration - A (1)
+audit\admin_mixins.py
+    C 7:0 JournalAdminMixin - A (3)
+    M 20:4 JournalAdminMixin.delete_queryset - A (3)
+    M 10:4 JournalAdminMixin.save_model - A (2)
+    M 15:4 JournalAdminMixin.delete_model - A (1)
+audit\apps.py
+    C 4:0 AuditConfig - A (1)
+audit\models.py
+    C 5:0 JournalAudit - A (2)
+    M 35:4 JournalAudit.__str__ - A (1)
+audit\services.py
+    F 4:0 journaliser - A (3)
+audit\views.py
+    C 7:0 AuditListe - A (1)
+audit\migrations\0001_initial.py
+    C 8:0 Migration - A (1)
+audit\migrations\0002_alter_journalaudit_action.py
+    C 6:0 Migration - A (1)
+api\serializers.py
+    C 6:0 LivreSerializer - A (1)
+api\views.py
+    C 8:0 LivreListe - A (2)
+    M 11:4 LivreListe.get_queryset - A (1)
+    C 15:0 LivreDetail - A (1)
+
+92 blocks (classes, functions, methods) analyzed.
+Average complexity: A (1.7391304347826086)
